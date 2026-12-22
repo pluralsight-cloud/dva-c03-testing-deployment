@@ -1,0 +1,5 @@
+Flask
+serverless-wsgi
+environs
+boto3
+requests
